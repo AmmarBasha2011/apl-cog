@@ -1,0 +1,20 @@
+{
+  "name": "cog",
+  "package": "cog",
+  "version": "1.0.0",
+  "title": "مكتبة cog — مكتبة cog للغة APL للغة APL",
+  "description": "مكتبة cog للغة APL. كلمات عربية للغة APL تلف حزمة cog.",
+  "entry": "cog_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cog"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cog"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cog"
+}
