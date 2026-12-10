@@ -3,7 +3,7 @@
  "package": "cog",
  "version": "1.0.0",
  "title": "مكتبة cog للغة APL",
- "description": "مكتبة cog للغة APL. كلمات عربية للغة APL تلف حزمة cog.",
+ "description": "حزم تشغيل لموديلات التعلم الآلي بأسماء عربية: مسارات الملفات وتحويلها وحذفها.",
  "entry": "cog_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
